@@ -1,0 +1,11 @@
+[package]
+name = "soa_vs_aos"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "full_simulation_benchmark"
+harness = false
